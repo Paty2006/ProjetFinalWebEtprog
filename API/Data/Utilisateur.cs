@@ -1,5 +1,5 @@
 ﻿
-namespace BackEnd.Modeles
+namespace API.Data
 {
     public class Utilisateur
     {

@@ -4,16 +4,20 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace BackEnd.Modeles
+namespace API.Data
 {
-    public class Categorie
+    public class Image
     {
         public int Id { get; set; }
-        public string Nom { get; set; }
+
+        public required int ProduitId { get; set; }
+        public Produit? Produit { get; set; }
+
+        public required string Url { get; set; }
 
         public override string ToString()
         {
-            return Nom;
+            return Url;
         }
     }
 }

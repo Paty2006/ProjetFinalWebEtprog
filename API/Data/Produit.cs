@@ -4,17 +4,17 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace BackEnd.Modeles
+namespace API.Data
 {
     public class Produit
     {
         public int Id { get; set; }
-        public string Nom { get; set; }
-        public string Description { get; set; }
-        public decimal Prix { get; set; }
-        public int Stock { get; set; }
+        public required string Nom { get; set; }
+        public required string Description { get; set; }
+        public required decimal Prix { get; set; }
+        public required int Stock { get; set; }
 
-        public int CategorieId { get; set; }
+        public required int CategorieId { get; set; }
         public Categorie? Categorie { get; set; }
 
         public override string ToString()
